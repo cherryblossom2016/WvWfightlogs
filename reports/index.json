@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.12"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261114-155635-x7ny",
+      "title": "Emperor Salty",
+      "commanders": [
+        "Emperor Salty"
+      ],
+      "guild": {
+        "id": "76722086-86E0-F111-BB23-1221ED2FB4CF",
+        "name": "I Always Move",
+        "tag": "LEFT"
+      },
+      "dateStart": "2026-11-14T23:56:35.000Z",
+      "dateEnd": "2026-11-15T01:56:53.626Z",
+      "dateLabel": "11/14/2026, 3:56:35 PM - 11/14/2026, 5:56:53 PM",
+      "url": "https://cherryblossom2016.github.io/WvWfightlogs/?report=20261114-155635-x7ny",
+      "publishedBy": "cherryblossom2016",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 12,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 2,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 45
+      }
+    },
     {
       "id": "20261111-160640-3apy",
       "title": "Salty Chopsticks",
